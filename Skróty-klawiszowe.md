@@ -6,3 +6,4 @@
 1. Show console **alt + shift + Q, C**
 
 Reset layoutu Window -> Reset Perspective
+Ustawienie UTF-8 w Eclipse: https://stackoverflow.com/questions/9180981/how-to-support-utf-8-encoding-in-eclipse
