@@ -4,8 +4,8 @@
 * <b>Sortowanie listy:</b> Collections.sort(list);
 * <b>HashMap</b>
 * <b>Ustawienie Locale na w scannerze:</b> scanner.useLocale(locale);
-> ENGLISH lub US - double czytane z kropkami <br>
-> Defaultowy - double czytane z przecinkami
+> Locale.ENGLISH lub Locale.US - double czytane z kropkami <br>
+> pl_PL(defaultowy) - double czytane z przecinkami
 
 ## Dodatkowo:
 
