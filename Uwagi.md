@@ -1,4 +1,4 @@
-## Co warto wiedzieć:
+## Co warto wiedzieć/umieć/znać:
 
 * <b>Porównywanie stringów w Javie:</b> str1.equals(str2);
 * <b>Sortowanie listy:</b> Collections.sort(list);
