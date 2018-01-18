@@ -7,6 +7,8 @@
 * <b>Ustawienie Locale na w scannerze:</b> scanner.useLocale(locale);
 > Locale.ENGLISH lub Locale.US - double czytane z kropkami <br>
 > pl_PL(defaultowy) - double czytane z przecinkami
+* <b>Policzenie wystąpień znaku (np. 3):</b>
+> str.length() - str.replaceAll("3", "").length();
 
 ## Dodatkowo:
 
